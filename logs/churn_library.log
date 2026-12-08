@@ -1,0 +1,8 @@
+2026-12-09 01:08:48,868 - INFO - Starting churn library tests
+2026-12-09 01:08:48,874 - INFO - Testing import_data: SUCCESS
+2026-12-09 01:08:48,874 - INFO - Testing import_data: Dataframe shape is valid
+2026-12-09 01:08:49,710 - INFO - Testing perform_eda: SUCCESS
+2026-12-09 01:08:49,731 - INFO - Testing encoder_helper: SUCCESS
+2026-12-09 01:08:49,747 - INFO - Testing perform_feature_engineering: SUCCESS
+2026-12-09 01:09:01,665 - INFO - Testing train_models: SUCCESS
+2026-12-09 01:09:01,666 - INFO - All tests completed successfully
